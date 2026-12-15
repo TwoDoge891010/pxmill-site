@@ -1,0 +1,14 @@
+# 临时与中间产物
+tmp/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# 本地预览与编辑器缓存
+out/
+.wrangler/
+.DS_Store
+Thumbs.db
+*.log
+desktop.ini
