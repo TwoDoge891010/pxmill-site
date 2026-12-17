@@ -122,8 +122,11 @@ def main() -> int:
     if RELOAD and not DRY:
         chan = transport.open_session()
         chan.exec_command("nginx -t && (systemctl reload nginx || nginx -s reload)")
-        print(chan.makefile("", -1).read().decode("utf-8", "replace"))
-        print("nginx 重载完成")
+        out = chan.makefile("r", -1).read().decode("utf-8", "replace")
+        err = chan.makefile_stderr("r", -1).read().decode("utf-8", "replace")
+        code = chan.recv_exit_status()
+        print(out + err)
+        print("nginx 重载完成" if code == 0 else f"[WARN] nginx 重载返回 {code}")
     transport.close()
 
     print(f"[OK] 上传 {uploaded} 个（{sent / 1048576:.1f} MB），跳过 {skipped} 个，删除 {removed} 个")
