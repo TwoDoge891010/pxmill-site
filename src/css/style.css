@@ -370,7 +370,7 @@ h2{font-size:clamp(24px,2.9vw,40px);line-height:1.26}
 .client-col .mini{margin-top:10px;padding-top:8px;border-top:1px solid var(--line2)}
 
 /* 五大业务卡片 */
-.biz-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.1vw,14px);margin-top:clamp(16px,2.6vh,24px)}
+.biz-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.1vw,14px);margin-top:clamp(16px,2.6vh,24px)}
 .biz-card{display:flex;flex-direction:column;padding:clamp(12px,1.4vw,18px);border:1px solid var(--line2);
   background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.006));border-radius:2px;
   transition:border-color .3s,transform .4s var(--ease)}
@@ -390,7 +390,9 @@ h2{font-size:clamp(24px,2.9vw,40px);line-height:1.26}
 .portrait-shot img{aspect-ratio:3/4;object-fit:cover}
 @media (min-width:901px){
   #biz1-feature-light .media-split,
-  #biz1-feature-show .media-split{grid-template-columns:minmax(0,.66fr) minmax(0,1.34fr)}
+  #biz1-feature-show .media-split,
+  #biz6-feature-light .media-split,
+  #biz6-feature-show .media-split{grid-template-columns:minmax(0,.66fr) minmax(0,1.34fr)}
 }
 .cards.c1{grid-template-columns:1fr}
 .cards.c1 .card p{font-size:12px}

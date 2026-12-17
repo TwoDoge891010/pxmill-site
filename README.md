@@ -8,7 +8,7 @@
 | 代码仓库 | https://github.com/TwoDoge891010/pxmill-site |
 | 托管 | 腾讯云轻量服务器 `43.143.31.75`（OpenCloudOS + Nginx） |
 | 站点根目录 | `/var/www/pxmill` |
-| 结构 | `src/index.html` 入口页 + `src/deck.html` 28 页业务介绍 |
+| 结构 | `src/index.html` 入口页 + `src/deck.html` 34 页业务介绍 |
 
 `src/` 里的内容**就是线上内容**，没有构建步骤，改完直接同步即可。
 
@@ -26,8 +26,8 @@ pxmill-site/
 ├── docs/deploy-notes.md      服务器 / DNS / HTTPS 细节与排障
 ├── scripts/deploy.py         部署脚本（Python，跨平台）
 └── src/                      ★ 站点全部内容，直接对应线上
-    ├── index.html            入口页：封面动效 + 五个服务方向
-    ├── deck.html             28 页业务介绍（单文件，全部页面都在里面）
+    ├── index.html            入口页：封面动效 + 六个服务方向
+    ├── deck.html             34 页业务介绍（单文件，全部页面都在里面）
     ├── css/home.css          入口页样式
     ├── css/style.css         业务介绍样式
     ├── js/home.js            入口页动效（含封面 canvas）
@@ -51,8 +51,8 @@ python -m http.server 8080 --directory src
 
 | 想改什么 | 改哪个文件 |
 |---|---|
-| 首页标题、副标题、五个服务方向 | `src/index.html` |
-| 28 页正文（团队 / 客户 / 业务 / 交付） | `src/deck.html`，同一文件内按 `<section>` 分页 |
+| 首页标题、副标题、六个服务方向 | `src/index.html` |
+| 34 页正文（团队 / 客户 / 业务 / 交付） | `src/deck.html`，同一文件内按 `<section>` 分页 |
 | 入口页配色、布局、动效 | `src/css/home.css`、`src/js/home.js` |
 | 业务介绍配色、版式 | `src/css/style.css`、`src/js/app.js` |
 | 换图片 | 放进 `src/assets/img/`；**同名替换**最省事，改名要同步改 HTML 引用 |
